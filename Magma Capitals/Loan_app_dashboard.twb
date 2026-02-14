@@ -1,0 +1,1398 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='loan_data (loan_data)' inline='true' name='federated.1t5c25t18ivzic1b6bi41115hc3r' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='loan_data' name='excel-direct.04o0skt108xxli1cxnsyv1sucxc8'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Admin/Downloads/loan_data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.04o0skt108xxli1cxnsyv1sucxc8' name='loan_data' table='[loan_data$]' type='table'>
+          <columns gridOrigin='A1:N10001:no:A1:N10001:0' header='yes' outcome='6'>
+            <column datatype='integer' name='person_age' ordinal='0' />
+            <column datatype='string' name='person_gender' ordinal='1' />
+            <column datatype='string' name='person_education' ordinal='2' />
+            <column datatype='integer' name='person_income' ordinal='3' />
+            <column datatype='integer' name='person_emp_exp' ordinal='4' />
+            <column datatype='string' name='person_home_ownership' ordinal='5' />
+            <column datatype='integer' name='loan_amnt' ordinal='6' />
+            <column datatype='string' name='loan_intent' ordinal='7' />
+            <column datatype='real' name='loan_int_rate' ordinal='8' />
+            <column datatype='real' name='loan_percent_income' ordinal='9' />
+            <column datatype='integer' name='cb_person_cred_hist_length' ordinal='10' />
+            <column datatype='integer' name='credit_score' ordinal='11' />
+            <column datatype='string' name='previous_loan_defaults_on_file' ordinal='12' />
+            <column datatype='integer' name='loan_status' ordinal='13' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:N10001:no:A1:N10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[person_age]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_age</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[person_gender]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_gender</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_education</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[person_education]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_education</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[person_income]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_income</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_emp_exp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[person_emp_exp]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_emp_exp</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>person_home_ownership</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[person_home_ownership]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>person_home_ownership</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_amnt</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[loan_amnt]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>loan_amnt</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_intent</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[loan_intent]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>loan_intent</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_int_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[loan_int_rate]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>loan_int_rate</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_percent_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[loan_percent_income]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>loan_percent_income</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cb_person_cred_hist_length</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cb_person_cred_hist_length]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>cb_person_cred_hist_length</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>credit_score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[credit_score]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>credit_score</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_loan_defaults_on_file</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[previous_loan_defaults_on_file]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>previous_loan_defaults_on_file</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_status</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[loan_status]</local-name>
+            <parent-name>[loan_data]</parent-name>
+            <remote-alias>loan_status</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='None' caption='Person Income (bin)' datatype='integer' name='[Person Income (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='4' formula='[person_income]' peg='0' size='102345' />
+      </column>
+      <column caption='loan_data' datatype='table' name='[__tableau_internal_object_id__].[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]' role='measure' type='quantitative' />
+      <column caption='Cb Person Cred Hist Length' datatype='integer' name='[cb_person_cred_hist_length]' role='measure' type='quantitative' />
+      <column caption='Credit Score' datatype='integer' name='[credit_score]' role='measure' type='quantitative' />
+      <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+      <column caption='Loan Int Rate' datatype='real' name='[loan_int_rate]' role='measure' type='quantitative' />
+      <column caption='Loan Intent' datatype='string' name='[loan_intent]' role='dimension' type='nominal' />
+      <column caption='Loan Percent Income' datatype='real' name='[loan_percent_income]' role='measure' type='quantitative' />
+      <column caption='Loan Status' datatype='integer' name='[loan_status]' role='measure' type='quantitative' />
+      <column caption='Person Age' datatype='integer' name='[person_age]' role='measure' type='quantitative' />
+      <column caption='Person Education' datatype='string' name='[person_education]' role='dimension' type='nominal' />
+      <column caption='Person Emp Exp' datatype='integer' name='[person_emp_exp]' role='measure' type='quantitative' />
+      <column caption='Person Gender' datatype='string' name='[person_gender]' role='dimension' type='nominal' />
+      <column caption='Person Home Ownership' datatype='string' name='[person_home_ownership]' role='dimension' type='nominal' />
+      <column caption='Person Income' datatype='integer' name='[person_income]' role='measure' type='quantitative' />
+      <column caption='Previous Loan Defaults On File' datatype='string' name='[previous_loan_defaults_on_file]' role='dimension' type='nominal' />
+      <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):ok]' pivot='key' type='ordinal' />
+      <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:ok]' pivot='key' type='ordinal' />
+      <group caption='Action (Loan Intent,Person Home Ownership)' hidden='true' name='[Action (Loan Intent,Person Home Ownership)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[loan_intent]' />
+          <groupfilter function='level-members' level='[person_home_ownership]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Loan Status,Person Education)' hidden='true' name='[Action (Loan Status,Person Education)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[none:loan_status:ok]' />
+          <groupfilter function='level-members' level='[person_education]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Person Education)' hidden='true' name='[Action (Person Education)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[person_education]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Person Income (bin),Loan Status)' hidden='true' name='[Action (Person Income (bin),Loan Status)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[none:Person Income (bin):ok]' />
+          <groupfilter function='level-members' level='[none:loan_status:ok]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Admin/AppData/Local/Temp/TableauTemp/#TableauTemp_15nz9uh0cf1mcv1ahtivu1dhyrtr.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/23/2025 05:45:51 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>person_age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[person_age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_age</remote-alias>
+              <ordinal>0</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>70</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>person_gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[person_gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_gender</remote-alias>
+              <ordinal>1</ordinal>
+              <family>loan_data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>person_education</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[person_education]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_education</remote-alias>
+              <ordinal>2</ordinal>
+              <family>loan_data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>person_income</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[person_income]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_income</remote-alias>
+              <ordinal>3</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>31648</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>person_emp_exp</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[person_emp_exp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_emp_exp</remote-alias>
+              <ordinal>4</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>73</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>person_home_ownership</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[person_home_ownership]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>person_home_ownership</remote-alias>
+              <ordinal>5</ordinal>
+              <family>loan_data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_amnt</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[loan_amnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_amnt</remote-alias>
+              <ordinal>6</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1357</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_intent</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[loan_intent]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_intent</remote-alias>
+              <ordinal>7</ordinal>
+              <family>loan_data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_int_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[loan_int_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_int_rate</remote-alias>
+              <ordinal>8</ordinal>
+              <family>loan_data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1551</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_percent_income</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[loan_percent_income]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_percent_income</remote-alias>
+              <ordinal>9</ordinal>
+              <family>loan_data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>79</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cb_person_cred_hist_length</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cb_person_cred_hist_length]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cb_person_cred_hist_length</remote-alias>
+              <ordinal>10</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>credit_score</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[credit_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>credit_score</remote-alias>
+              <ordinal>11</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>452</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>previous_loan_defaults_on_file</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[previous_loan_defaults_on_file]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>previous_loan_defaults_on_file</remote-alias>
+              <ordinal>12</ordinal>
+              <family>loan_data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_status</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[loan_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_status</remote-alias>
+              <ordinal>13</ordinal>
+              <family>loan_data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[loan!data_AB45E4A9045447DBBF438DC3B41B1A95]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='loan_data' id='loan!data_AB45E4A9045447DBBF438DC3B41B1A95'>
+            <properties context=''>
+              <relation connection='excel-direct.04o0skt108xxli1cxnsyv1sucxc8' name='loan_data' table='[loan_data$]' type='table'>
+                <columns gridOrigin='A1:N10001:no:A1:N10001:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='person_age' ordinal='0' />
+                  <column datatype='string' name='person_gender' ordinal='1' />
+                  <column datatype='string' name='person_education' ordinal='2' />
+                  <column datatype='integer' name='person_income' ordinal='3' />
+                  <column datatype='integer' name='person_emp_exp' ordinal='4' />
+                  <column datatype='string' name='person_home_ownership' ordinal='5' />
+                  <column datatype='integer' name='loan_amnt' ordinal='6' />
+                  <column datatype='string' name='loan_intent' ordinal='7' />
+                  <column datatype='real' name='loan_int_rate' ordinal='8' />
+                  <column datatype='real' name='loan_percent_income' ordinal='9' />
+                  <column datatype='integer' name='cb_person_cred_hist_length' ordinal='10' />
+                  <column datatype='integer' name='credit_score' ordinal='11' />
+                  <column datatype='string' name='previous_loan_defaults_on_file' ordinal='12' />
+                  <column datatype='integer' name='loan_status' ordinal='13' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_4FAF601C53754A8D85FE4F27A0BB55C9]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 4' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_C24AA97D37794317B36E1D372FECF9BF]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 1' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_FED5995875A740EDA6DB2EA2E2C0C13F]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 5' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 4 (generated)' name='[Action4_C4FE23B066F64371A1A57FC1303B6254]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 3' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='12'>Loans Based on Education</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='loan_data (loan_data)' name='federated.1t5c25t18ivzic1b6bi41115hc3r' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1t5c25t18ivzic1b6bi41115hc3r'>
+            <column aggregation='None' caption='Person Income (bin)' datatype='integer' name='[Person Income (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='4' formula='[person_income]' peg='0' size='102345' />
+            </column>
+            <column-instance column='[person_age]' derivation='Count' name='[cnt:person_age:qk]' pivot='key' type='quantitative' />
+            <column caption='Loan Intent' datatype='string' name='[loan_intent]' role='dimension' type='nominal' />
+            <column caption='Loan Status' datatype='integer' name='[loan_status]' role='measure' type='quantitative' />
+            <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[person_education]' derivation='None' name='[none:person_education:nk]' pivot='key' type='nominal' />
+            <column caption='Person Age' datatype='integer' name='[person_age]' role='measure' type='quantitative' />
+            <column caption='Person Education' datatype='string' name='[person_education]' role='dimension' type='nominal' />
+            <column caption='Person Home Ownership' datatype='string' name='[person_home_ownership]' role='dimension' type='nominal' />
+            <column caption='Person Income' datatype='integer' name='[person_income]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_4FAF601C53754A8D85FE4F27A0BB55C9]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[loan_intent]' />
+              <groupfilter function='level-members' level='[person_home_ownership]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]'>
+            <groupfilter function='level-members' level='[person_education]' user:ui-action-filter='[Action3_FED5995875A740EDA6DB2EA2E2C0C13F]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_C4FE23B066F64371A1A57FC1303B6254]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Person Income (bin):ok]' />
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:person_education:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_age:qk]</rows>
+        <cols>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]</cols>
+      </table>
+      <simple-id uuid='{CD95D13F-4488-4E7D-B505-A7669651ADBB}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='12'>Loan Distribution with Income</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='loan_data (loan_data)' name='federated.1t5c25t18ivzic1b6bi41115hc3r' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1t5c25t18ivzic1b6bi41115hc3r'>
+            <column aggregation='None' caption='Person Income (bin)' datatype='integer' name='[Person Income (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='4' formula='[person_income]' peg='0' size='102345' />
+            </column>
+            <column-instance column='[loan_amnt]' derivation='Avg' name='[avg:loan_amnt:qk]' pivot='key' type='quantitative' />
+            <column caption='Loan Amnt' datatype='integer' name='[loan_amnt]' role='measure' type='quantitative' />
+            <column caption='Loan Intent' datatype='string' name='[loan_intent]' role='dimension' type='nominal' />
+            <column caption='Loan Status' datatype='integer' name='[loan_status]' role='measure' type='quantitative' />
+            <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:qk]' pivot='key' type='quantitative' />
+            <column caption='Person Education' datatype='string' name='[person_education]' role='dimension' type='nominal' />
+            <column caption='Person Home Ownership' datatype='string' name='[person_home_ownership]' role='dimension' type='nominal' />
+            <column caption='Person Income' datatype='integer' name='[person_income]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_4FAF601C53754A8D85FE4F27A0BB55C9]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[loan_intent]' />
+              <groupfilter function='level-members' level='[person_home_ownership]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_C24AA97D37794317B36E1D372FECF9BF]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+              <groupfilter function='level-members' level='[person_education]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]'>
+            <groupfilter function='level-members' level='[person_education]' user:ui-action-filter='[Action3_FED5995875A740EDA6DB2EA2E2C0C13F]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):ok]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='AVG([loan_amnt])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Person Income (bin):ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):qk]' included-values='in-range'>
+            <min>1</min>
+            <max>10</max>
+          </filter>
+          <slices>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):ok]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):qk]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+            <encodings>
+              <color column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1t5c25t18ivzic1b6bi41115hc3r].[avg:loan_amnt:qk]</rows>
+        <cols>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):qk]</cols>
+        <show-full-range>
+          <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Person Income (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{F74CC86F-3A94-4D88-A952-A3FF171CB4BA}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='12'>Correlation Between Home and</run>
+            <run>Æ&#10;</run>
+            <run fontsize='12'> Lone Intent</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='loan_data (loan_data)' name='federated.1t5c25t18ivzic1b6bi41115hc3r' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1t5c25t18ivzic1b6bi41115hc3r'>
+            <column aggregation='None' caption='Person Income (bin)' datatype='integer' name='[Person Income (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='4' formula='[person_income]' peg='0' size='102345' />
+            </column>
+            <column-instance column='[person_gender]' derivation='Count' name='[cnt:person_gender:qk]' pivot='key' type='quantitative' />
+            <column caption='Loan Intent' datatype='string' name='[loan_intent]' role='dimension' type='nominal' />
+            <column caption='Loan Status' datatype='integer' name='[loan_status]' role='measure' type='quantitative' />
+            <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_intent]' derivation='None' name='[none:loan_intent:nk]' pivot='key' type='nominal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[person_home_ownership]' derivation='None' name='[none:person_home_ownership:nk]' pivot='key' type='nominal' />
+            <column caption='Person Education' datatype='string' name='[person_education]' role='dimension' type='nominal' />
+            <column caption='Person Gender' datatype='string' name='[person_gender]' role='dimension' type='nominal' />
+            <column caption='Person Home Ownership' datatype='string' name='[person_home_ownership]' role='dimension' type='nominal' />
+            <column caption='Person Income' datatype='integer' name='[person_income]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_C24AA97D37794317B36E1D372FECF9BF]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+              <groupfilter function='level-members' level='[person_education]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]'>
+            <groupfilter function='level-members' level='[person_education]' user:ui-action-filter='[Action3_FED5995875A740EDA6DB2EA2E2C0C13F]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_C4FE23B066F64371A1A57FC1303B6254]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Person Income (bin):ok]' />
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:person_home_ownership:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_gender:qk]' shelf='rows'>
+              <sort-filter-info>
+                <sort-filter level-name='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_intent:nk]' member-value='&quot;EDUCATION&quot;' />
+              </sort-filter-info>
+            </shelf-sort-v2>
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Education)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='cell-w' value='20' />
+            <format attr='cell-h' value='20' />
+            <format attr='cell' value='20' />
+            <format attr='cell-q' value='100' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_gender:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7999999523162842' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:person_home_ownership:nk]</rows>
+        <cols>[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_intent:nk]</cols>
+      </table>
+      <simple-id uuid='{60C54C5C-168D-4D37-A28A-DDFF3342F753}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='12'>Percentage Distribution  of Qualifications</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='loan_data (loan_data)' name='federated.1t5c25t18ivzic1b6bi41115hc3r' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1t5c25t18ivzic1b6bi41115hc3r'>
+            <column aggregation='None' caption='Person Income (bin)' datatype='integer' name='[Person Income (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='4' formula='[person_income]' peg='0' size='102345' />
+            </column>
+            <column caption='Loan Intent' datatype='string' name='[loan_intent]' role='dimension' type='nominal' />
+            <column caption='Loan Status' datatype='integer' name='[loan_status]' role='measure' type='quantitative' />
+            <column-instance column='[Person Income (bin)]' derivation='None' name='[none:Person Income (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[person_education]' derivation='None' name='[none:person_education:nk]' pivot='key' type='nominal' />
+            <column caption='Person Education' datatype='string' name='[person_education]' role='dimension' type='nominal' />
+            <column caption='Person Home Ownership' datatype='string' name='[person_home_ownership]' role='dimension' type='nominal' />
+            <column caption='Person Income' datatype='integer' name='[person_income]' role='measure' type='quantitative' />
+            <column-instance column='[loan_status]' derivation='Sum' name='[sum:loan_status:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_4FAF601C53754A8D85FE4F27A0BB55C9]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[loan_intent]' />
+              <groupfilter function='level-members' level='[person_home_ownership]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_C24AA97D37794317B36E1D372FECF9BF]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+              <groupfilter function='level-members' level='[person_education]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_C4FE23B066F64371A1A57FC1303B6254]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Person Income (bin):ok]' />
+              <groupfilter function='level-members' level='[none:loan_status:ok]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Intent,Person Home Ownership)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Loan Status,Person Education)]</column>
+            <column>[federated.1t5c25t18ivzic1b6bi41115hc3r].[Action (Person Income (bin),Loan Status)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' />
+              <size column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' />
+              <text column='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:person_education:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E4D978E4-CD96-4351-BBEA-73A1D71D7819}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size minheight='560' minwidth='420' sizing-mode='range' />
+      <zones>
+        <zone h='41047' id='3' name='Sheet 1' w='36450' x='1212' y='2027' />
+        <zone h='12838' id='4' name='Sheet 1' pane-specification-id='2' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]' type-v2='color' w='12121' x='29177' y='2027' />
+        <zone h='42061' id='5' name='Sheet 3' w='36017' x='2165' y='43581' />
+        <zone h='40034' id='6' name='Sheet 4' w='37922' x='43203' y='845' />
+        <zone h='49662' id='8' name='Sheet 5' w='37662' x='43550' y='42568' />
+        <zone h='12838' id='10' name='Sheet 5' pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' type-v2='color' w='12121' x='29091' y='44932' />
+        <zone h='11655' id='7' name='Sheet 4' pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_gender:qk]' type-v2='color' w='12121' x='69264' y='676' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='12' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97298' id='11' param='vert' type-v2='layout-flow' w='98614' x='693' y='1351'>
+                <zone fixed-size='224' h='40034' id='6' is-fixed='true' name='Sheet 4' w='37922' x='43203' y='845'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='11655' id='7' name='Sheet 4' pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_gender:qk]' type-v2='color' w='12121' x='69264' y='676'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='230' h='41047' id='3' is-fixed='true' name='Sheet 1' w='36450' x='1212' y='2027'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12838' id='4' name='Sheet 1' pane-specification-id='2' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]' type-v2='color' w='12121' x='29177' y='2027'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='278' h='49662' id='8' is-fixed='true' name='Sheet 5' w='37662' x='43550' y='42568'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12838' id='10' name='Sheet 5' pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' type-v2='color' w='12121' x='29091' y='44932'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='236' h='42061' id='5' is-fixed='true' name='Sheet 3' w='36017' x='2165' y='43581'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{054D58F8-C9F4-4D35-9BEA-D6E96F937C2C}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3D131F6C-F038-4E13-B7EE-E1EF99D81A7E}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:Person Income (bin):ok]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[none:loan_status:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D3ED3074-FABD-4B18-9672-F9A258141672}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[cnt:person_gender:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D34BB308-C41F-4FCD-AF8A-1E3300364025}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.1t5c25t18ivzic1b6bi41115hc3r].[sum:loan_status:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{FC917AEF-ECA7-49D2-9262-B6AD26CC2847}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{FB7F3DFB-8814-4626-AF60-04F44AB5F012}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
